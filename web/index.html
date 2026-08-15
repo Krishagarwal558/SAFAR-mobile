@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SAFAR Dashboard</title><link rel="stylesheet" href="/web/style.css"></head>
+<body><main class="dashboard">
+  <header><div><p class="eyebrow">MOBILE SAFETY DASHBOARD</p><h1>SAFAR</h1></div><p id="server-status" class="status">● CONNECTING</p></header>
+  <section class="card live"><h2>Live status</h2><div class="status-grid"><div><span>HZ</span><strong id="hazard">—</strong></div><div><span>RISK</span><strong id="risk">—</strong></div><div><span>DECISION</span><strong id="decision">—</strong></div></div></section>
+  <section class="card"><h2>Lead hazard</h2><dl id="lead"><dt>Track ID</dt><dd>—</dd><dt>Class</dt><dd>—</dd><dt>Path</dt><dd>—</dd><dt>Traffic</dt><dd>—</dd><dt>Motion</dt><dd>—</dd></dl></section>
+  <section class="card"><h2>Physical state</h2><dl id="physical"><dt>Distance</dt><dd>UNKNOWN</dd><dt>Ego speed</dt><dd>UNKNOWN</dd><dt>Closing speed</dt><dd>UNKNOWN</dd><dt>TTC</dt><dd>UNKNOWN</dd></dl></section>
+  <section class="card"><h2>Reason</h2><p id="reason">Waiting for state…</p></section>
+  <section class="card"><h2>Active tracks</h2><div id="tracks" class="tracks">No active tracks</div></section>
+</main><script src="/web/app.js"></script></body></html>
